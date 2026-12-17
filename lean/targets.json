@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010219-A9F9-ErdosPlanarLowMultiplicityDistanceCountsDiverge",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "57ce7e8fe89642fd460d448991ff553e3f43f4cbbbcc668259596f80a78d18d5",
+      "source": {
+        "revision": "396cc22c9b25fd1db1140aabd7f3811cd7614117",
+        "path": "README.md",
+        "sha256": "2c47010180a10cf29c77615f87794aff2fcc883811504bdfdfcbd504ad3c8933",
+        "authors": [
+          "Paul Erdős",
+          "János Pach"
+        ],
+        "locator": "Erdős Problems 132, #content, second question. Marchetto, July 2026 working draft, Section 1, pp. 1–2, displayed quotation, second question.",
+        "prior_credit": "Marchetto attributes the divergence question to Erdős and Pach and cites their 1990 paper. Hopf and Pannwitz proved the diameter multiplicity bound, which guarantees one qualifying distance whenever there are at least two points."
+      },
+      "reading": {
+        "en": {
+          "statement": "Must $g(A)$ tend to infinity uniformly as $n\\to\\infty$? More precisely, for every $k\\in\\mathbb{N}$, is there an $N\\in\\mathbb{N}$ such that every $A$ with $n\\ge N$ has $g(A)\\ge k$?",
+          "title": "Divergence of low-multiplicity distance counts (Erdős Problem 132, second question)",
+          "value": "The quantified threshold expresses a guarantee that holds for all planar configurations of sufficiently many points and makes the required uniformity explicit."
+        },
+        "zh": {
+          "statement": "当 $n\\to\\infty$ 时，$g(A)$ 是否一致趋于无穷？具体地，对每个 $k\\in\\mathbb{N}$，是否都存在 $N\\in\\mathbb{N}$，使每个满足 $n\\ge N$ 的 $A$ 都有 $g(A)\\ge k$？",
+          "title": "平面点集的低重数距离种数是否一致趋于无穷（埃尔德什第 132 题第二问）",
+          "value": "量化的点数阈值明确了一致性的要求。只要点数达到阈值，任意平面构型都必须具有指定数量的低重数距离。"
+        }
+      }
+    }
+  }
 }
